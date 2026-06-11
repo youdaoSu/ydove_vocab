@@ -51,4 +51,3 @@ npm run dev
 - SpringBoot 3.2.5 + JDK 21 + MySQL（后端，可选）
 - 有道词典 API + Web Speech API
 
-> AI生成
